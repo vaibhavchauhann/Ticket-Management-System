@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background:skyblue; 
+        display:flex; 
+        justify-content:center; 
+        align-items:center;
+        height:50vh; 
+    }
+    .cloud{
+        position: relative;
+        height: 200px;
+        width: 100px;
+    }
+    .cir1{
+        height:100px;
+        width:100px;
+        border:solid white;
+        border-radius:50%;
+        position:relative;
+        background-color: white;
+        position:absolute;
+        left: 0;  
+        top: -20px; 
+
+    }
+    .cir2{
+        height:100px;
+        width:100px;
+        border:solid white;
+        border-radius:50%;
+        position:absolute;
+        background-color: white;
+        left: 70px; top: -40px;
+    }
+    .cir3{
+        height:100px;
+        width:100px;
+        border:solid white;
+        border-radius:50%;
+        position:absolute;
+        background-color: white;
+        left: 140px; top: -20px;
+    }
+    
+    .rectangle{
+        height:80px;
+        width:100px;
+        border:solid white;
+        background-color: white;
+        border-radius: 75%;
+        position: relative;
+        top:25px;
+        left:65px;
+    }
+    .raindrop1{
+        position:absolute;
+        width:5px;
+        height:10px;
+        border-radius:50%;
+        top:120px;
+        left: 50px;
+        background-color: rgb(89, 161, 225);
+        animation: rain 1s linear infinite;
+    }
+     @keyframes rain{
+        0%{ transform: translateY(0); opacity: 1;}
+        80%{ opacity: 1;}
+        100%{ transform: translateY(200px); opacity: 0;}
+     }
+    .raindrop2{
+        position:absolute;
+        width:5px;
+        height:10px;
+        border-radius:50%;
+        top:140px;
+        left: 90px;
+        background-color: rgb(89, 161, 225);
+        animation: rain 1s linear infinite;
+    }
+    .raindrop3{
+        position:absolute;
+        width:5px;
+        height:10px;
+        border-radius:50%;
+        top:100px;
+        left: 140px;
+        background-color: rgb(89, 161, 225);
+        animation: rain 1s linear infinite;
+    }
+    .raindrop4{
+        position:absolute;
+        width:5px;
+        height:10px;
+        border-radius:50%;
+        top:106px;
+        left: 180px;
+        background-color: rgb(89, 161, 225);
+        animation: rain 1s linear infinite;
+    }
+    .raindrop5{
+        position:absolute;
+        width:5px;
+        height:10px;
+        border-radius:50%;
+        top:160px;
+        left: 220px;
+        background-color: rgb(89, 161, 225);
+        animation: rain 1s linear infinite;
+    }
+</style>
+<body>
+    <div class="cloud">
+    <div class="rectangle"></div>
+    <div class="cir1"></div>
+    <div class="cir2"></div>
+    <div class="cir3"></div>
+
+
+    <div class="raindrop1"></div>
+    <div class="raindrop2"></div>
+    <div class="raindrop3"></div>
+    <div class="raindrop4"></div>
+    <div class="raindrop5"></div>
+    <div class="raindrop6"></div>
+    </div>
+</body>
+</html>
